@@ -1,0 +1,30 @@
+
+
+Solution for carrots, bushes, and hay:
+
+clear()
+move(East)
+move(East)
+for i in range(get_world_size()):
+	till()
+	move(West)
+while True:	
+	for i in range(get_world_size()):
+		harvest()
+		plant(Entities.Carrot)
+		move(West)
+	move(South)
+	for i in range(get_world_size()):
+		harvest()
+		move(West)
+	move(South)
+	for i in range(get_world_size()):
+		harvest()
+		plant(Entities.Bush)
+		move(West)
+	move(North)
+	for i in range(get_world_size()):
+		harvest()
+		move(West)
+	move(North)
+		
